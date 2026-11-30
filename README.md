@@ -18,6 +18,6 @@ n8n · Google Apps Script · Notion API · Webhooks · Claude Code · OpenRouter
 
 ## Links
 
-- [Portfolio](https://app.notion.com/p/Anastasiia-Ukrainska-AI-Automator-3c61a7c286c881c7b3f0e59620343c67)
+- [Portfolio](https://sustaining-grain-2ce.notion.site/Portfolio-3c61a7c286c881c7b3f0e59620343c67)
 - [LinkedIn](https://www.linkedin.com/in/anastasiia-ukrainska-072061302/)
 - Email: aiia.d.ukrainska@gmail.com
